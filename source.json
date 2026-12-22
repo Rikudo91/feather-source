@@ -1,0 +1,41 @@
+{
+  "name": "Rikudo91",
+  "subtitle": "Arabic OCR, EPUB Readers & Utility Apps",
+  "description": "Official Feather & AltStore app source for Rikudo91 projects.",
+  "identifier": "com.rikudo91.feather",
+  "sourceURL": "https://raw.githubusercontent.com/Rikudo91/feather-source/main/source.json",
+  "website": "https://github.com/Rikudo91",
+  "apps": [
+    {
+      "name": "Qtob",
+      "bundleIdentifier": "com.arabicbookocr.qtob",
+      "developerName": "Rikudo91",
+      "subtitle": "Arabic AI OCR, EPUB Reader & KOReader Sync",
+      "localizedDescription": "Qtob is a bold flat-design Arabic book studio & full-featured EPUB 3 reader for iPad and iPhone.\n\n• Home dashboard with Currently Reading book, progress & highlights\n• Full-screen WKWebView reader (RTL/LTR, Paginated/Scroll, overflow fix, custom fonts & CSS overrides)\n• Native PDFKit AI Arabic OCR to EPUB 3 (Gemini / OpenRouter / OpenAI-compatible)\n• Swift Charts reading stats dashboard\n• KOReader Wi-Fi KOSync & Qtob Transfer Pack (.zip)\n• 12 flat solid bold themes",
+      "tintColor": "E61E2A",
+      "versions": [
+        {
+          "version": "2.2.0",
+          "date": "2026-12-22",
+          "localizedDescription": "Qtob iPadOS Phase 1 + Phase 2: Flat bold themes, Home dashboard, Library Grid/List, WKWebView Reader, Swift Charts Stats, KOReader KOSync & native PDFKit AI Arabic OCR.",
+          "downloadURL": "https://github.com/Rikudo91/feather-source/releases/download/qtob-ios-v2.0.0/Qtob-unsigned.ipa",
+          "size": 0
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": [
+    {
+      "title": "Welcome to Rikudo91 Feather Source",
+      "identifier": "welcome-rikudo91-2026",
+      "caption": "Qtob is now listed! Future Rikudo91 apps and updates will appear right here automatically.",
+      "date": "2026-12-22",
+      "tintColor": "E61E2A",
+      "notify": true
+    }
+  ]
+}
