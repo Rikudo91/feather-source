@@ -15,11 +15,11 @@
       "tintColor": "E61E2A",
       "versions": [
         {
-          "version": "2.10.0",
+          "version": "2.11.0",
           "date": "2026-12-26",
-          "localizedDescription": "Library ordered by reading status, with expandable headings for author, series, genre, language, publisher and year. Roomier reader with a slider over the whole book, a way back after a jump, and highlights shown on the page. Imports books, statistics and progress copied from a PocketBook.",
-          "downloadURL": "https://github.com/Rikudo91/feather-source/releases/download/qtob-ios-v2.10.0/Qtob-unsigned.ipa",
-          "size": 1785487
+          "localizedDescription": "Two-way PocketBook sync: positions, highlights and reading time go back to KOReader, by USB or Wi-Fi, and the place read last wins. Full PocketBook reading history in the statistics. One, two or three text columns in the reader.",
+          "downloadURL": "https://github.com/Rikudo91/feather-source/releases/download/qtob-ios-v2.11.0/Qtob-unsigned.ipa",
+          "size": 1879653
         }
       ],
       "appPermissions": {
