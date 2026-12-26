@@ -15,11 +15,11 @@
       "tintColor": "E61E2A",
       "versions": [
         {
-          "version": "2.2.0",
-          "date": "2026-12-22",
-          "localizedDescription": "Qtob iPadOS Phase 1 + Phase 2: Flat bold themes, Home dashboard, Library Grid/List, WKWebView Reader, Swift Charts Stats, KOReader KOSync & native PDFKit AI Arabic OCR.",
-          "downloadURL": "https://github.com/Rikudo91/feather-source/releases/download/qtob-ios-v2.0.0/Qtob-unsigned.ipa",
-          "size": 0
+          "version": "2.10.0",
+          "date": "2026-12-26",
+          "localizedDescription": "Library ordered by reading status, with expandable headings for author, series, genre, language, publisher and year. Roomier reader with a slider over the whole book, a way back after a jump, and highlights shown on the page. Imports books, statistics and progress copied from a PocketBook.",
+          "downloadURL": "https://github.com/Rikudo91/feather-source/releases/download/qtob-ios-v2.10.0/Qtob-unsigned.ipa",
+          "size": 1785487
         }
       ],
       "appPermissions": {
